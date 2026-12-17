@@ -1,0 +1,17 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase Admin credentials
+serviceAccountKey.json
+
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# Logs & OS files
+logs
+*.log
+.DS_Store
